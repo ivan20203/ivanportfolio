@@ -1,0 +1,57 @@
+---
+title: "LangGecko - Bilingual Learning Platform"
+publishedAt: "2025-06-01"
+summary: "Full-stack SaaS platform enabling users to create bilingual audio content for language learning, built with Next.js, Supabase, Azure, and Stripe."
+images:
+  - "/images/projects/project-01/cover-01.jpg"
+  - "/images/projects/project-01/cover-02.jpg"
+team:
+  - name: "Ivan Pupo"
+    role: "Owner & Full-Stack Developer"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://www.linkedin.com/in/ivan-pupo/"
+---
+
+## Overview
+
+LangGecko is a full-stack software as a service (SaaS) platform that allows users to build bilingual MP3 audio files for language learning. The platform enables users to input text and select their desired language for learning, producing PDFs and MP3 audio with bilingual interleaved content.
+
+## Key Features
+
+- **Text-to-Audio Conversion**: Users can input text in their native language and receive bilingual audio output with interleaved translations.
+- **PDF Generation**: Alongside audio files, the platform generates PDF documents for visual reference during learning sessions.
+- **Multi-Language Support**: Support for multiple language pairs to accommodate diverse learning needs.
+- **User Authentication**: Secure user authentication and account management powered by Supabase.
+- **Payment Integration**: Stripe integration for subscription-based access to premium features.
+
+## Technologies Used
+
+- **Next.js**: For building a fast, server-rendered React application with excellent SEO capabilities.
+- **Supabase**: For authentication, database management, and real-time features.
+- **Microsoft Azure**: For text-to-speech services and cloud infrastructure.
+- **Stripe**: For secure payment processing and subscription management.
+- **TypeScript**: For type-safe code development.
+
+## Architecture
+
+The application follows a modern full-stack architecture:
+
+1. **Frontend**: Next.js with React for a responsive, user-friendly interface
+2. **Backend**: Next.js API routes and Supabase for serverless functions
+3. **Database**: PostgreSQL via Supabase for user data and content storage
+4. **Audio Processing**: Azure Cognitive Services for high-quality text-to-speech conversion
+5. **Payments**: Stripe webhooks for handling subscription lifecycle events
+
+## Challenges and Learnings
+
+Building LangGecko involved solving several interesting technical challenges:
+
+- **Audio Synchronization**: Ensuring proper timing and interleaving between languages in the generated audio files.
+- **Cost Optimization**: Managing Azure API costs while maintaining audio quality.
+- **User Experience**: Creating an intuitive interface for non-technical users to easily generate learning content.
+
+## Outcome
+
+LangGecko provides an accessible tool for language learners to create personalized bilingual audio content. The platform demonstrates proficiency in modern web development practices, cloud services integration, and SaaS business model implementation.
+
+Visit the live platform at [langgecko.com](https://langgecko.com)

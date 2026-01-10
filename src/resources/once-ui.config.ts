@@ -187,17 +187,16 @@ const mailchimp: MailchimpConfig = {
 // default schema data
 const schema: SchemaConfig = {
   logo: "",
-  type: "Organization",
-  name: "Once UI",
+  type: "Person",
+  name: "Ivan Pupo",
   description: home.description,
-  email: "lorant@once-ui.com",
+  email: "ivanpupo@gatech.edu",
 };
 
 // social links
 const sameAs: SameAsConfig = {
-  threads: "https://www.threads.com/@once_ui",
-  linkedin: "https://www.linkedin.com/company/once-ui/",
-  discord: "https://discord.com/invite/5EyAQ4eNdS",
+  github: "https://github.com/ivan20203",
+  linkedin: "https://www.linkedin.com/in/ivan-pupo/",
 };
 
 // social sharing configuration for blog posts
